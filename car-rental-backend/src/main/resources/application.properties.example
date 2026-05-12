@@ -1,0 +1,36 @@
+# ============================================================
+# Skopiuj ten plik jako application.properties i uzupełnij wartości
+# ============================================================
+
+# --- Baza danych PostgreSQL ---
+spring.datasource.url=jdbc:postgresql://localhost:5432/car_rental
+spring.datasource.username=postgres
+spring.datasource.password=posrgres
+
+# --- Hibernate / JPA ---
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+
+# --- JWT ---
+# Klucz musi mieć co najmniej 32 znaki (256-bitowy HMAC-SHA256)
+jwt.secret=pkbHmPe2o2uM40NJKyOSdO5TB68BH78wWcGQ3BJd488=
+jwt.expiration-minutes=60
+
+# --- Email (SMTP) ---
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=adres@gmail.com
+spring.mail.password=HASLO_APLIKACJI_GMAIL
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+# --- Aplikacja ---
+# URL frontendu używany w linkach weryfikacyjnych
+app.frontend-url=http://localhost:5173
+
+# --- CORS ---
+# Oddzielaj przecinkami, jeśli potrzeba więcej origins
+cors.allowed-origins=http://localhost:5173
+
+# --- reCAPTCHA v2 ---
+recaptcha.secret=KLUCZ_TAJNY_RECAPTCHA

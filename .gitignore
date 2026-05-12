@@ -1,0 +1,26 @@
+# Pliki konfiguracyjne z sekretami
+car-rental-backend/src/main/resources/application.properties
+car-rental-frontend/.env
+car-rental-frontend/.env.local
+car-rental-frontend/.env.production
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java / Maven
+target/
+out/
+*.log
+*.class
+*.war
+*.jar
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Materiały dydaktyczne
+/wykłady/
